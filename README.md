@@ -258,7 +258,7 @@ Developed as an academic machine learning project in the Department of Computer 
 | Team member | Student ID |
 | --- | --- |
 | Humayra Nur | 231002012 |
-| Md. Farhad | 241002014 |
+| Md. Farhad | 241002017 |
 
 Presented to Md. Atikuzzaman, Lecturer, Department of CSE.
 
